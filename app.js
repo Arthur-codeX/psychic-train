@@ -10,9 +10,20 @@ const process = require("node:process");
 //Utilz
 process.env.TZ = "Africa/Nairobi";
 
+/*
+js language: type safety
+Owners->Angular  web frame work.
+->typescript as superset for js
+-> write code -> convert to plain js -> runs
+android:python ,google ->java -> kotlin
+*/
+
 const PORT = process.env.PORT || 5050;
 const LESS_CPU = process.env.LESS_CPU || 0;
 const numCPUs = os.cpus().length;
+
+//send sms ->
+//send
 
 //8 cpu
 //less -2
